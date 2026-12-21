@@ -1,0 +1,4 @@
+device_type,students,avg_score,avg_accuracy
+desktop,4710,5.53,0.48
+mobile,2813,5.57,0.48
+tablet,405,5.6,0.49
